@@ -1,0 +1,25 @@
+dataset,method,incidents,avg_latency_ms,avg_evidence_size
+D1,Fixed rank fusion,146,19.53,317.0
+D1,Monolithic-agent simulation,146,199.07,8740.0
+D1,Raw anomaly ranking,146,7.3,46.0
+D1,STAR,146,23.38,10.0
+D1,Spatio-only,146,15.73,271.0
+D1,Temporal-only,146,12.06,46.0
+D2,Fixed rank fusion,161,18.03,247.0
+D2,Monolithic-agent simulation,161,241.424,11193.0
+D2,Raw anomaly ranking,161,7.05,41.0
+D2,STAR,161,23.23,10.0
+D2,Spatio-only,161,14.48,206.0
+D2,Temporal-only,161,11.51,41.0
+D3,Fixed rank fusion,90,10.95,35.0
+D3,Monolithic-agent simulation,90,89.27,2990.0
+D3,Raw anomaly ranking,90,5.5,10.0
+D3,STAR,90,22.3,10.0
+D3,Spatio-only,90,8.95,25.0
+D3,Temporal-only,90,8.1,10.0
+ALL,Fixed rank fusion,397,16.977,224.68
+ALL,Monolithic-agent simulation,397,191.355,8431.27
+ALL,Raw anomaly ranking,397,6.791,35.81
+ALL,STAR,397,23.074,10.0
+ALL,Spatio-only,397,13.686,188.87
+ALL,Temporal-only,397,10.939,35.81

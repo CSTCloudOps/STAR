@@ -1,0 +1,16 @@
+caller,callee,weight
+cart,redis-cart,1.0
+checkout,cart,0.2556
+checkout,currency,0.2144
+checkout,email,1.0
+checkout,payment,1.0
+checkout,shipping,1.0
+frontend,cart,0.4463
+frontend,checkout,1.0
+frontend,currency,0.1791
+frontend,productcatalog,0.5032
+frontend,recommendation,1.0
+payment,currency,0.3227
+recommendation,cart,0.2981
+recommendation,productcatalog,0.4968
+shipping,currency,0.2838

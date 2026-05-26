@@ -1,0 +1,47 @@
+{
+  "dataset": "D3",
+  "synthetic": true,
+  "seed": 2026,
+  "scale_factor": 0.001,
+  "num_instances": 10,
+  "num_failures": 90,
+  "time_span_days": 20,
+  "num_types": 9,
+  "failure_types": [
+    "CPU stress",
+    "memory stress",
+    "network delay",
+    "network loss",
+    "pod kill",
+    "container restart",
+    "disk pressure",
+    "I/O stress",
+    "service unavailable"
+  ],
+  "scenario": "GoogleOnlineBoutique deployed on Kubernetes",
+  "architecture": "10 Kubernetes service instances",
+  "record_counts_original": {
+    "trace": 91237629,
+    "metric": 30337763,
+    "logs": "available"
+  },
+  "generated_time_windows": 5760,
+  "generated_records": {
+    "metric": 460800,
+    "log": 71482,
+    "trace": 86400
+  },
+  "topology_direction": "caller -> callee",
+  "incident_mode_counts": {
+    "temporal": 44,
+    "spatial": 30,
+    "ambiguous": 16
+  },
+  "monitoring_stack": [
+    "Prometheus",
+    "Elastic",
+    "DeepFlow",
+    "Jaeger"
+  ],
+  "fault_injection": "ChaosMesh"
+}

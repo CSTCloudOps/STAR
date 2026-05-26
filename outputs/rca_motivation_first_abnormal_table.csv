@@ -1,0 +1,12 @@
+service,first_abnormal_time,peak_latency,root_cause_rank_by_time
+currency,120,103.565,1
+checkout,147,86.681,2
+frontend,162,148.621,3
+payment,,53.249,
+shipping,,50.508,
+recommendation,,47.974,
+cart,,45.207,
+productcatalog,,40.798,
+email,,34.015,
+ad,,31.05,
+redis-cart,,22.054,

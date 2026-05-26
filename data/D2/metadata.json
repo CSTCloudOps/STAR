@@ -1,0 +1,38 @@
+{
+  "dataset": "D2",
+  "synthetic": true,
+  "seed": 2026,
+  "scale_factor": 0.001,
+  "num_instances": 41,
+  "num_failures": 161,
+  "time_span_days": 11,
+  "num_types": 7,
+  "failure_types": [
+    "CPU Anomaly",
+    "Memory Exhaustion",
+    "Service Interruption",
+    "Storage Capacity",
+    "I/O Contention",
+    "Network Delay",
+    "Service Timeout"
+  ],
+  "scenario": "production-grade microservice system deployed on cloud infrastructure of a top-tier commercial bank",
+  "architecture": "41 production service and infrastructure instances",
+  "record_counts_original": {
+    "trace": 74060870,
+    "metric": 11368258,
+    "logs": "available"
+  },
+  "generated_time_windows": 3168,
+  "generated_records": {
+    "metric": 1039104,
+    "log": 160434,
+    "trace": 522720
+  },
+  "topology_direction": "caller -> callee",
+  "incident_mode_counts": {
+    "temporal": 81,
+    "spatial": 47,
+    "ambiguous": 33
+  }
+}

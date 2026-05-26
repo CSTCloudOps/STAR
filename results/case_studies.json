@@ -1,0 +1,1735 @@
+[
+  {
+    "dataset": "D1",
+    "incident_id": "D1_INC_0001",
+    "root_cause_instance": "service_35",
+    "failure_type": "Container Hardware",
+    "star_top5": [
+      "service_35",
+      "service_38",
+      "service_23",
+      "service_36",
+      "service_12"
+    ],
+    "explanation": "Spatio 证据有多个异常上游调用者，Judge 信任空间传播路径。",
+    "confidence": 0.78,
+    "temporal_margin": 0.0159,
+    "spatial_margin": 0.2078,
+    "temporal_cards": [
+      {
+        "candidate": "service_38",
+        "tau": "2024-01-01 00:12:18",
+        "tau_index": 3,
+        "local_score": 15.340791702270508,
+        "temporal_rank": 1,
+        "temporal_margin": 0.015867799520492554
+      },
+      {
+        "candidate": "service_35",
+        "tau": "2024-01-01 00:12:18",
+        "tau_index": 3,
+        "local_score": 14.123668670654297,
+        "temporal_rank": 2,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "service_36",
+        "tau": "2024-01-01 00:12:18",
+        "tau_index": 3,
+        "local_score": 10.174287796020508,
+        "temporal_rank": 3,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "vm_01",
+        "tau": "2024-01-01 00:12:18",
+        "tau_index": 3,
+        "local_score": 7.582376480102539,
+        "temporal_rank": 4,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "vm_02",
+        "tau": "2024-01-01 00:12:18",
+        "tau_index": 3,
+        "local_score": 7.030358791351318,
+        "temporal_rank": 5,
+        "temporal_margin": 0.0
+      }
+    ],
+    "spatial_cards": [
+      {
+        "candidate": "service_35",
+        "spatial_score": 24.850553512573242,
+        "local_score": 14.123668670654297,
+        "spatial_rank": 1,
+        "supporting_callers": [
+          {
+            "caller": "service_23",
+            "score": 15.089594841003418,
+            "weight": 0.328,
+            "contribution": 3.712040424346924
+          },
+          {
+            "caller": "service_38",
+            "score": 15.340791702270508,
+            "weight": 0.3164,
+            "contribution": 3.6403698921203613
+          },
+          {
+            "caller": "service_12",
+            "score": 15.395401954650879,
+            "weight": 0.1688,
+            "contribution": 1.9490578174591064
+          },
+          {
+            "caller": "service_36",
+            "score": 10.174287796020508,
+            "weight": 0.1868,
+            "contribution": 1.4254177808761597
+          }
+        ],
+        "spatial_margin": 0.20783297717571259
+      },
+      {
+        "candidate": "service_23",
+        "spatial_score": 19.685789108276367,
+        "local_score": 15.089594841003418,
+        "spatial_rank": 2,
+        "supporting_callers": [
+          {
+            "caller": "service_36",
+            "score": 10.174287796020508,
+            "weight": 0.2377,
+            "contribution": 1.8138211965560913
+          },
+          {
+            "caller": "service_32",
+            "score": 6.158914089202881,
+            "weight": 0.2117,
+            "contribution": 0.9778816103935242
+          },
+          {
+            "caller": "service_11",
+            "score": 4.14108419418335,
+            "weight": 0.2337,
+            "contribution": 0.7258285284042358
+          },
+          {
+            "caller": "service_03",
+            "score": 5.262857913970947,
+            "weight": 0.1724,
+            "contribution": 0.6804875135421753
+          },
+          {
+            "caller": "service_24",
+            "score": 3.6740400791168213,
+            "weight": 0.1445,
+            "contribution": 0.39817407727241516
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "service_38",
+        "spatial_score": 19.437843322753906,
+        "local_score": 15.340791702270508,
+        "spatial_rank": 3,
+        "supporting_callers": [
+          {
+            "caller": "service_36",
+            "score": 10.174287796020508,
+            "weight": 0.2502,
+            "contribution": 1.9092050790786743
+          },
+          {
+            "caller": "service_19",
+            "score": 3.4561386108398438,
+            "weight": 0.3049,
+            "contribution": 0.7903324961662292
+          },
+          {
+            "caller": "service_15",
+            "score": 6.495110034942627,
+            "weight": 0.1605,
+            "contribution": 0.7818488478660583
+          },
+          {
+            "caller": "service_08",
+            "score": 2.8863837718963623,
+            "weight": 0.2844,
+            "contribution": 0.6156656742095947
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "service_12",
+        "spatial_score": 18.18161392211914,
+        "local_score": 15.395401954650879,
+        "spatial_rank": 4,
+        "supporting_callers": [
+          {
+            "caller": "service_09",
+            "score": 3.290416717529297,
+            "weight": 0.2283,
+            "contribution": 0.5634015798568726
+          },
+          {
+            "caller": "service_13",
+            "score": 6.619871616363525,
+            "weight": 0.1088,
+            "contribution": 0.5401815176010132
+          },
+          {
+            "caller": "service_16",
+            "score": 3.614102363586426,
+            "weight": 0.1958,
+            "contribution": 0.5307309627532959
+          },
+          {
+            "caller": "service_10",
+            "score": 3.127600908279419,
+            "weight": 0.2018,
+            "contribution": 0.47336241602897644
+          },
+          {
+            "caller": "vm_05",
+            "score": 3.4254820346832275,
+            "weight": 0.1496,
+            "contribution": 0.3843390941619873
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "service_20",
+        "spatial_score": 15.338085174560547,
+        "local_score": 11.26058292388916,
+        "spatial_rank": 5,
+        "supporting_callers": [
+          {
+            "caller": "service_13",
+            "score": 6.619871616363525,
+            "weight": 0.325,
+            "contribution": 1.6135936975479126
+          },
+          {
+            "caller": "service_37",
+            "score": 6.555055141448975,
+            "weight": 0.3049,
+            "contribution": 1.4989771842956543
+          },
+          {
+            "caller": "service_02",
+            "score": 3.4762871265411377,
+            "weight": 0.3701,
+            "contribution": 0.9649303555488586
+          }
+        ],
+        "spatial_margin": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "D1",
+    "incident_id": "D1_INC_0002",
+    "root_cause_instance": "service_18",
+    "failure_type": "Network",
+    "star_top5": [
+      "service_18",
+      "service_22",
+      "service_14",
+      "service_01",
+      "service_20"
+    ],
+    "explanation": "Temporal 与 Spatio 的 Top-1 一致，Judge 直接提升该候选。",
+    "confidence": 0.92,
+    "temporal_margin": 0.1122,
+    "spatial_margin": 0.459,
+    "temporal_cards": [
+      {
+        "candidate": "service_18",
+        "tau": "2024-01-01 00:57:24",
+        "tau_index": 14,
+        "local_score": 23.985424041748047,
+        "temporal_rank": 1,
+        "temporal_margin": 0.1122332215309143
+      },
+      {
+        "candidate": "service_22",
+        "tau": "2024-01-01 00:57:24",
+        "tau_index": 14,
+        "local_score": 10.525616645812988,
+        "temporal_rank": 2,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "service_14",
+        "tau": "2024-01-01 00:57:24",
+        "tau_index": 14,
+        "local_score": 9.496527671813965,
+        "temporal_rank": 3,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "service_20",
+        "tau": "2024-01-01 00:57:24",
+        "tau_index": 14,
+        "local_score": 8.161703109741211,
+        "temporal_rank": 4,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "service_12",
+        "tau": "2024-01-01 00:57:24",
+        "tau_index": 14,
+        "local_score": 7.9981818199157715,
+        "temporal_rank": 5,
+        "temporal_margin": 0.0
+      }
+    ],
+    "spatial_cards": [
+      {
+        "candidate": "service_18",
+        "spatial_score": 31.75457000732422,
+        "local_score": 23.985424041748047,
+        "spatial_rank": 1,
+        "supporting_callers": [
+          {
+            "caller": "service_01",
+            "score": 11.133898735046387,
+            "weight": 0.1812,
+            "contribution": 1.5130969285964966
+          },
+          {
+            "caller": "service_32",
+            "score": 9.565613746643066,
+            "weight": 0.1941,
+            "contribution": 1.3925142288208008
+          },
+          {
+            "caller": "service_30",
+            "score": 10.908798217773438,
+            "weight": 0.1663,
+            "contribution": 1.3605998754501343
+          },
+          {
+            "caller": "service_22",
+            "score": 10.525616645812988,
+            "weight": 0.161,
+            "contribution": 1.2709681987762451
+          },
+          {
+            "caller": "service_00",
+            "score": 10.555061340332031,
+            "weight": 0.1433,
+            "contribution": 1.1344051361083984
+          }
+        ],
+        "spatial_margin": 0.45902666449546814
+      },
+      {
+        "candidate": "service_01",
+        "spatial_score": 17.178375244140625,
+        "local_score": 11.133898735046387,
+        "spatial_rank": 2,
+        "supporting_callers": [
+          {
+            "caller": "service_32",
+            "score": 9.565613746643066,
+            "weight": 0.4016,
+            "contribution": 2.8811628818511963
+          },
+          {
+            "caller": "service_14",
+            "score": 9.496527671813965,
+            "weight": 0.354,
+            "contribution": 2.5213282108306885
+          },
+          {
+            "caller": "service_31",
+            "score": 3.502370834350586,
+            "weight": 0.2444,
+            "contribution": 0.6419845819473267
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "service_14",
+        "spatial_score": 16.731887817382812,
+        "local_score": 9.496527671813965,
+        "spatial_rank": 3,
+        "supporting_callers": [
+          {
+            "caller": "service_18",
+            "score": 23.985424041748047,
+            "weight": 0.2413,
+            "contribution": 4.340762138366699
+          },
+          {
+            "caller": "service_23",
+            "score": 7.216004371643066,
+            "weight": 0.3331,
+            "contribution": 1.8027383089065552
+          },
+          {
+            "caller": "service_25",
+            "score": 3.3846569061279297,
+            "weight": 0.2717,
+            "contribution": 0.6897084712982178
+          },
+          {
+            "caller": "service_19",
+            "score": 3.4840798377990723,
+            "weight": 0.1539,
+            "contribution": 0.40214991569519043
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "service_22",
+        "spatial_score": 16.05649757385254,
+        "local_score": 10.525616645812988,
+        "spatial_rank": 4,
+        "supporting_callers": [
+          {
+            "caller": "service_20",
+            "score": 8.161703109741211,
+            "weight": 0.4074,
+            "contribution": 2.4938085079193115
+          },
+          {
+            "caller": "service_30",
+            "score": 10.908798217773438,
+            "weight": 0.2882,
+            "contribution": 2.3579368591308594
+          },
+          {
+            "caller": "service_29",
+            "score": 2.9747486114501953,
+            "weight": 0.3044,
+            "contribution": 0.6791351437568665
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "service_04",
+        "spatial_score": 16.05281639099121,
+        "local_score": 7.0460076332092285,
+        "spatial_rank": 5,
+        "supporting_callers": [
+          {
+            "caller": "service_18",
+            "score": 23.985424041748047,
+            "weight": 0.4164,
+            "contribution": 7.490647792816162
+          },
+          {
+            "caller": "service_31",
+            "score": 3.502370834350586,
+            "weight": 0.393,
+            "contribution": 1.0323238372802734
+          },
+          {
+            "caller": "service_25",
+            "score": 3.3846569061279297,
+            "weight": 0.1906,
+            "contribution": 0.48383671045303345
+          }
+        ],
+        "spatial_margin": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "D1",
+    "incident_id": "D1_INC_0003",
+    "root_cause_instance": "service_23",
+    "failure_type": "Memory",
+    "star_top5": [
+      "service_23",
+      "service_36",
+      "service_11",
+      "service_03",
+      "service_24"
+    ],
+    "explanation": "Spatio 证据有多个异常上游调用者，Judge 信任空间传播路径。",
+    "confidence": 0.78,
+    "temporal_margin": 0.0017,
+    "spatial_margin": 0.122,
+    "temporal_cards": [
+      {
+        "candidate": "service_36",
+        "tau": "2024-01-01 01:54:48",
+        "tau_index": 28,
+        "local_score": 16.691307067871094,
+        "temporal_rank": 1,
+        "temporal_margin": 0.0017404993996024132
+      },
+      {
+        "candidate": "service_11",
+        "tau": "2024-01-01 01:54:48",
+        "tau_index": 28,
+        "local_score": 16.546051025390625,
+        "temporal_rank": 2,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "service_23",
+        "tau": "2024-01-01 01:54:48",
+        "tau_index": 28,
+        "local_score": 16.35958480834961,
+        "temporal_rank": 3,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "service_03",
+        "tau": "2024-01-01 01:54:48",
+        "tau_index": 28,
+        "local_score": 15.2555513381958,
+        "temporal_rank": 4,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "service_24",
+        "tau": "2024-01-01 01:54:48",
+        "tau_index": 28,
+        "local_score": 12.248543739318848,
+        "temporal_rank": 5,
+        "temporal_margin": 0.0
+      }
+    ],
+    "spatial_cards": [
+      {
+        "candidate": "service_23",
+        "spatial_score": 26.961999893188477,
+        "local_score": 16.35958480834961,
+        "spatial_rank": 1,
+        "supporting_callers": [
+          {
+            "caller": "service_36",
+            "score": 16.691307067871094,
+            "weight": 0.2377,
+            "contribution": 2.9756429195404053
+          },
+          {
+            "caller": "service_11",
+            "score": 16.546051025390625,
+            "weight": 0.2337,
+            "contribution": 2.900109052658081
+          },
+          {
+            "caller": "service_03",
+            "score": 15.2555513381958,
+            "weight": 0.1724,
+            "contribution": 1.9725427627563477
+          },
+          {
+            "caller": "service_32",
+            "score": 8.985575675964355,
+            "weight": 0.2117,
+            "contribution": 1.4266847372055054
+          },
+          {
+            "caller": "service_24",
+            "score": 12.248543739318848,
+            "weight": 0.1445,
+            "contribution": 1.327435851097107
+          }
+        ],
+        "spatial_margin": 0.12203515321016312
+      },
+      {
+        "candidate": "service_03",
+        "spatial_score": 23.671688079833984,
+        "local_score": 15.2555513381958,
+        "spatial_rank": 2,
+        "supporting_callers": [
+          {
+            "caller": "service_11",
+            "score": 16.546051025390625,
+            "weight": 0.2997,
+            "contribution": 3.7191386222839355
+          },
+          {
+            "caller": "service_24",
+            "score": 12.248543739318848,
+            "weight": 0.2324,
+            "contribution": 2.134921073913574
+          },
+          {
+            "caller": "service_25",
+            "score": 8.725946426391602,
+            "weight": 0.2096,
+            "contribution": 1.3717187643051147
+          },
+          {
+            "caller": "service_34",
+            "score": 6.144570827484131,
+            "weight": 0.2583,
+            "contribution": 1.190356969833374
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "service_11",
+        "spatial_score": 21.531871795654297,
+        "local_score": 16.546051025390625,
+        "spatial_rank": 3,
+        "supporting_callers": [
+          {
+            "caller": "service_23",
+            "score": 16.35958480834961,
+            "weight": 0.2218,
+            "contribution": 2.72141695022583
+          },
+          {
+            "caller": "service_39",
+            "score": 3.7616894245147705,
+            "weight": 0.3132,
+            "contribution": 0.8836208581924438
+          },
+          {
+            "caller": "service_21",
+            "score": 4.534565448760986,
+            "weight": 0.2235,
+            "contribution": 0.7601065039634705
+          },
+          {
+            "caller": "service_17",
+            "score": 3.4253621101379395,
+            "weight": 0.2416,
+            "contribution": 0.6206756234169006
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "service_36",
+        "spatial_score": 20.615230560302734,
+        "local_score": 16.691307067871094,
+        "spatial_rank": 4,
+        "supporting_callers": [
+          {
+            "caller": "service_28",
+            "score": 6.384805202484131,
+            "weight": 0.3053,
+            "contribution": 1.461960792541504
+          },
+          {
+            "caller": "service_21",
+            "score": 4.534565448760986,
+            "weight": 0.2779,
+            "contribution": 0.9451168179512024
+          },
+          {
+            "caller": "service_12",
+            "score": 7.478521347045898,
+            "weight": 0.1452,
+            "contribution": 0.8144109845161438
+          },
+          {
+            "caller": "service_26",
+            "score": 3.448387622833252,
+            "weight": 0.2716,
+            "contribution": 0.7024365663528442
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "service_24",
+        "spatial_score": 18.4002685546875,
+        "local_score": 12.248543739318848,
+        "spatial_rank": 5,
+        "supporting_callers": [
+          {
+            "caller": "service_00",
+            "score": 10.438687324523926,
+            "weight": 0.4629,
+            "contribution": 3.624051332473755
+          },
+          {
+            "caller": "service_01",
+            "score": 6.274867534637451,
+            "weight": 0.5371,
+            "contribution": 2.5276734828948975
+          }
+        ],
+        "spatial_margin": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "D2",
+    "incident_id": "D2_INC_0001",
+    "root_cause_instance": "bank_svc_28",
+    "failure_type": "Network Delay",
+    "star_top5": [
+      "bank_svc_28",
+      "mq_00",
+      "bank_svc_31",
+      "bank_svc_11",
+      "bank_svc_13"
+    ],
+    "explanation": "Temporal 与 Spatio 的 Top-1 一致，Judge 直接提升该候选。",
+    "confidence": 0.92,
+    "temporal_margin": 0.0718,
+    "spatial_margin": 0.3016,
+    "temporal_cards": [
+      {
+        "candidate": "bank_svc_28",
+        "tau": "2024-01-01 00:40:00",
+        "tau_index": 8,
+        "local_score": 15.337576866149902,
+        "temporal_rank": 1,
+        "temporal_margin": 0.07184906303882599
+      },
+      {
+        "candidate": "bank_svc_11",
+        "tau": "2024-01-01 00:40:00",
+        "tau_index": 8,
+        "local_score": 9.827624320983887,
+        "temporal_rank": 2,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "mq_00",
+        "tau": "2024-01-01 00:40:00",
+        "tau_index": 8,
+        "local_score": 8.974380493164062,
+        "temporal_rank": 3,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "cache_02",
+        "tau": "2024-01-01 00:40:00",
+        "tau_index": 8,
+        "local_score": 5.987374782562256,
+        "temporal_rank": 4,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_00",
+        "tau": "2024-01-01 00:40:00",
+        "tau_index": 8,
+        "local_score": 5.884974479675293,
+        "temporal_rank": 5,
+        "temporal_margin": 0.0
+      }
+    ],
+    "spatial_cards": [
+      {
+        "candidate": "bank_svc_28",
+        "spatial_score": 23.572532653808594,
+        "local_score": 15.337576866149902,
+        "spatial_rank": 1,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_11",
+            "score": 9.827624320983887,
+            "weight": 0.6181,
+            "contribution": 4.555840969085693
+          },
+          {
+            "caller": "bank_svc_31",
+            "score": 12.844954490661621,
+            "weight": 0.3819,
+            "contribution": 3.6791160106658936
+          }
+        ],
+        "spatial_margin": 0.3015744388103485
+      },
+      {
+        "candidate": "bank_svc_31",
+        "spatial_score": 16.463659286499023,
+        "local_score": 12.844954490661621,
+        "spatial_rank": 2,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_18",
+            "score": 5.886300086975098,
+            "weight": 0.3975,
+            "contribution": 1.7548532485961914
+          },
+          {
+            "caller": "bank_svc_26",
+            "score": 5.8538641929626465,
+            "weight": 0.2299,
+            "contribution": 1.0093525648117065
+          },
+          {
+            "caller": "bank_svc_16",
+            "score": 3.0577876567840576,
+            "weight": 0.3726,
+            "contribution": 0.8544987440109253
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "mq_00",
+        "spatial_score": 15.281647682189941,
+        "local_score": 8.974380493164062,
+        "spatial_rank": 3,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_28",
+            "score": 15.337576866149902,
+            "weight": 0.1595,
+            "contribution": 1.834757685661316
+          },
+          {
+            "caller": "bank_svc_11",
+            "score": 9.827624320983887,
+            "weight": 0.1687,
+            "contribution": 1.2434401512145996
+          },
+          {
+            "caller": "bank_svc_13",
+            "score": 8.503069877624512,
+            "weight": 0.1592,
+            "contribution": 1.0152665376663208
+          },
+          {
+            "caller": "bank_svc_31",
+            "score": 12.844954490661621,
+            "weight": 0.0898,
+            "contribution": 0.8651077151298523
+          },
+          {
+            "caller": "bank_svc_17",
+            "score": 5.789397239685059,
+            "weight": 0.1791,
+            "contribution": 0.7776607871055603
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_13",
+        "spatial_score": 13.80626392364502,
+        "local_score": 8.503069877624512,
+        "spatial_rank": 4,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_28",
+            "score": 15.337576866149902,
+            "weight": 0.3379,
+            "contribution": 3.886925458908081
+          },
+          {
+            "caller": "bank_svc_22",
+            "score": 2.794593334197998,
+            "weight": 0.444,
+            "contribution": 0.930599570274353
+          },
+          {
+            "caller": "bank_svc_25",
+            "score": 2.9690914154052734,
+            "weight": 0.2181,
+            "contribution": 0.4856691062450409
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_26",
+        "spatial_score": 12.714788436889648,
+        "local_score": 5.8538641929626465,
+        "spatial_rank": 5,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_11",
+            "score": 9.827624320983887,
+            "weight": 0.5133,
+            "contribution": 3.7833895683288574
+          },
+          {
+            "caller": "bank_svc_14",
+            "score": 8.431025505065918,
+            "weight": 0.4867,
+            "contribution": 3.0775351524353027
+          }
+        ],
+        "spatial_margin": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "D2",
+    "incident_id": "D2_INC_0002",
+    "root_cause_instance": "bank_svc_13",
+    "failure_type": "Service Timeout",
+    "star_top5": [
+      "bank_svc_13",
+      "bank_svc_28",
+      "bank_svc_11",
+      "bank_svc_22",
+      "bank_svc_05"
+    ],
+    "explanation": "Temporal 与 Spatio 的 Top-1 一致，Judge 直接提升该候选。",
+    "confidence": 0.92,
+    "temporal_margin": 0.1316,
+    "spatial_margin": 0.2942,
+    "temporal_cards": [
+      {
+        "candidate": "bank_svc_13",
+        "tau": "2024-01-01 01:55:00",
+        "tau_index": 23,
+        "local_score": 17.327051162719727,
+        "temporal_rank": 1,
+        "temporal_margin": 0.13158442080020905
+      },
+      {
+        "candidate": "bank_svc_11",
+        "tau": "2024-01-01 01:55:00",
+        "tau_index": 23,
+        "local_score": 5.927201271057129,
+        "temporal_rank": 2,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_05",
+        "tau": "2024-01-01 01:55:00",
+        "tau_index": 23,
+        "local_score": 5.905066967010498,
+        "temporal_rank": 3,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_15",
+        "tau": "2024-01-01 01:55:00",
+        "tau_index": 23,
+        "local_score": 5.553503513336182,
+        "temporal_rank": 4,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_12",
+        "tau": "2024-01-01 01:55:00",
+        "tau_index": 23,
+        "local_score": 5.41472864151001,
+        "temporal_rank": 5,
+        "temporal_margin": 0.0
+      }
+    ],
+    "spatial_cards": [
+      {
+        "candidate": "bank_svc_13",
+        "spatial_score": 26.711688995361328,
+        "local_score": 17.327051162719727,
+        "spatial_rank": 1,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_22",
+            "score": 12.880343437194824,
+            "weight": 0.444,
+            "contribution": 4.289154529571533
+          },
+          {
+            "caller": "bank_svc_28",
+            "score": 13.639158248901367,
+            "weight": 0.3379,
+            "contribution": 3.4565036296844482
+          },
+          {
+            "caller": "bank_svc_25",
+            "score": 10.019746780395508,
+            "weight": 0.2181,
+            "contribution": 1.6389800310134888
+          }
+        ],
+        "spatial_margin": 0.2941676676273346
+      },
+      {
+        "candidate": "bank_svc_28",
+        "spatial_score": 18.853973388671875,
+        "local_score": 13.639158248901367,
+        "spatial_rank": 2,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_11",
+            "score": 5.927201271057129,
+            "weight": 0.6181,
+            "contribution": 2.7477023601531982
+          },
+          {
+            "caller": "bank_svc_31",
+            "score": 8.613471984863281,
+            "weight": 0.3819,
+            "contribution": 2.467113733291626
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_22",
+        "spatial_score": 16.7995548248291,
+        "local_score": 12.880343437194824,
+        "spatial_rank": 3,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_25",
+            "score": 10.019746780395508,
+            "weight": 0.3034,
+            "contribution": 2.2799932956695557
+          },
+          {
+            "caller": "bank_svc_17",
+            "score": 3.2252397537231445,
+            "weight": 0.2547,
+            "contribution": 0.6161014437675476
+          },
+          {
+            "caller": "bank_svc_01",
+            "score": 3.0846176147460938,
+            "weight": 0.2305,
+            "contribution": 0.5332532525062561
+          },
+          {
+            "caller": "bank_svc_09",
+            "score": 3.08817982673645,
+            "weight": 0.2115,
+            "contribution": 0.4898625314235687
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_25",
+        "spatial_score": 13.705742835998535,
+        "local_score": 10.019746780395508,
+        "spatial_rank": 4,
+        "supporting_callers": [
+          {
+            "caller": "mq_01",
+            "score": 8.237899780273438,
+            "weight": 0.3445,
+            "contribution": 2.128467321395874
+          },
+          {
+            "caller": "bank_svc_14",
+            "score": 3.1721982955932617,
+            "weight": 0.3653,
+            "contribution": 0.8691030740737915
+          },
+          {
+            "caller": "bank_svc_00",
+            "score": 3.162992238998413,
+            "weight": 0.2902,
+            "contribution": 0.6884252429008484
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "mq_00",
+        "spatial_score": 12.697781562805176,
+        "local_score": 5.883271217346191,
+        "spatial_rank": 5,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_13",
+            "score": 17.327051162719727,
+            "weight": 0.1592,
+            "contribution": 2.068850040435791
+          },
+          {
+            "caller": "bank_svc_28",
+            "score": 13.639158248901367,
+            "weight": 0.1595,
+            "contribution": 1.6315842866897583
+          },
+          {
+            "caller": "bank_svc_25",
+            "score": 10.019746780395508,
+            "weight": 0.1484,
+            "contribution": 1.115197777748108
+          },
+          {
+            "caller": "bank_svc_11",
+            "score": 5.927201271057129,
+            "weight": 0.1687,
+            "contribution": 0.7499391436576843
+          },
+          {
+            "caller": "bank_svc_31",
+            "score": 8.613471984863281,
+            "weight": 0.0898,
+            "contribution": 0.5801173448562622
+          }
+        ],
+        "spatial_margin": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "D2",
+    "incident_id": "D2_INC_0003",
+    "root_cause_instance": "bank_svc_15",
+    "failure_type": "Memory Exhaustion",
+    "star_top5": [
+      "bank_svc_15",
+      "bank_svc_02",
+      "cache_02",
+      "bank_svc_10",
+      "cache_00"
+    ],
+    "explanation": "Temporal 与 Spatio 的 Top-1 一致，Judge 直接提升该候选。",
+    "confidence": 0.92,
+    "temporal_margin": 0.1267,
+    "spatial_margin": 0.3831,
+    "temporal_cards": [
+      {
+        "candidate": "bank_svc_15",
+        "tau": "2024-01-01 03:30:00",
+        "tau_index": 42,
+        "local_score": 16.77068328857422,
+        "temporal_rank": 1,
+        "temporal_margin": 0.12671437859535217
+      },
+      {
+        "candidate": "cache_02",
+        "tau": "2024-01-01 03:30:00",
+        "tau_index": 42,
+        "local_score": 6.1452507972717285,
+        "temporal_rank": 2,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "cache_00",
+        "tau": "2024-01-01 03:30:00",
+        "tau_index": 42,
+        "local_score": 5.795308589935303,
+        "temporal_rank": 3,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "db_02",
+        "tau": "2024-01-01 03:30:00",
+        "tau_index": 42,
+        "local_score": 5.7661237716674805,
+        "temporal_rank": 4,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_31",
+        "tau": "2024-01-01 03:30:00",
+        "tau_index": 42,
+        "local_score": 5.727477550506592,
+        "temporal_rank": 5,
+        "temporal_margin": 0.0
+      }
+    ],
+    "spatial_cards": [
+      {
+        "candidate": "bank_svc_15",
+        "spatial_score": 24.967491149902344,
+        "local_score": 16.77068328857422,
+        "spatial_rank": 1,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_02",
+            "score": 12.538304328918457,
+            "weight": 0.2464,
+            "contribution": 2.3170785903930664
+          },
+          {
+            "caller": "bank_svc_22",
+            "score": 10.87704849243164,
+            "weight": 0.2115,
+            "contribution": 1.7253718376159668
+          },
+          {
+            "caller": "bank_svc_08",
+            "score": 9.571916580200195,
+            "weight": 0.2231,
+            "contribution": 1.6016210317611694
+          },
+          {
+            "caller": "bank_svc_10",
+            "score": 10.583878517150879,
+            "weight": 0.1867,
+            "contribution": 1.482007622718811
+          },
+          {
+            "caller": "bank_svc_00",
+            "score": 10.790921211242676,
+            "weight": 0.1323,
+            "contribution": 1.07072913646698
+          }
+        ],
+        "spatial_margin": 0.3831306993961334
+      },
+      {
+        "candidate": "bank_svc_02",
+        "spatial_score": 15.401679039001465,
+        "local_score": 12.538304328918457,
+        "spatial_rank": 2,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_26",
+            "score": 5.615237236022949,
+            "weight": 0.2855,
+            "contribution": 1.2023626565933228
+          },
+          {
+            "caller": "bank_svc_30",
+            "score": 3.0074634552001953,
+            "weight": 0.4002,
+            "contribution": 0.9026901721954346
+          },
+          {
+            "caller": "bank_svc_13",
+            "score": 3.216977834701538,
+            "weight": 0.3143,
+            "contribution": 0.7583221197128296
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_10",
+        "spatial_score": 14.868202209472656,
+        "local_score": 10.583878517150879,
+        "spatial_rank": 3,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_01",
+            "score": 5.947480201721191,
+            "weight": 0.539,
+            "contribution": 2.404268741607666
+          },
+          {
+            "caller": "bank_svc_24",
+            "score": 5.437611103057861,
+            "weight": 0.461,
+            "contribution": 1.8800541162490845
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_08",
+        "spatial_score": 14.38516616821289,
+        "local_score": 9.571916580200195,
+        "spatial_rank": 4,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_02",
+            "score": 12.538304328918457,
+            "weight": 0.3527,
+            "contribution": 3.316694974899292
+          },
+          {
+            "caller": "bank_svc_17",
+            "score": 3.220433473587036,
+            "weight": 0.2839,
+            "contribution": 0.6857107877731323
+          },
+          {
+            "caller": "bank_svc_05",
+            "score": 2.8488950729370117,
+            "weight": 0.2107,
+            "contribution": 0.45019662380218506
+          },
+          {
+            "caller": "bank_svc_07",
+            "score": 3.149068593978882,
+            "weight": 0.1527,
+            "contribution": 0.3606470823287964
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "bank_svc_22",
+        "spatial_score": 13.711531639099121,
+        "local_score": 10.87704849243164,
+        "spatial_rank": 5,
+        "supporting_callers": [
+          {
+            "caller": "bank_svc_01",
+            "score": 5.947480201721191,
+            "weight": 0.2305,
+            "contribution": 1.0281707048416138
+          },
+          {
+            "caller": "bank_svc_25",
+            "score": 2.992460250854492,
+            "weight": 0.3034,
+            "contribution": 0.6809343099594116
+          },
+          {
+            "caller": "bank_svc_17",
+            "score": 3.220433473587036,
+            "weight": 0.2547,
+            "contribution": 0.6151832938194275
+          },
+          {
+            "caller": "bank_svc_09",
+            "score": 3.2163660526275635,
+            "weight": 0.2115,
+            "contribution": 0.5101960897445679
+          }
+        ],
+        "spatial_margin": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "D3",
+    "incident_id": "D3_INC_0001",
+    "root_cause_instance": "cart",
+    "failure_type": "container restart",
+    "star_top5": [
+      "cart",
+      "redis-cart",
+      "recommendation",
+      "productcatalog",
+      "checkout"
+    ],
+    "explanation": "Temporal 与 Spatio 的 Top-1 一致，Judge 直接提升该候选。",
+    "confidence": 0.92,
+    "temporal_margin": 0.1719,
+    "spatial_margin": 0.3436,
+    "temporal_cards": [
+      {
+        "candidate": "cart",
+        "tau": "2024-01-01 01:20:00",
+        "tau_index": 16,
+        "local_score": 20.3774356842041,
+        "temporal_rank": 1,
+        "temporal_margin": 0.1718687117099762
+      },
+      {
+        "candidate": "redis-cart",
+        "tau": "2024-01-01 01:20:00",
+        "tau_index": 16,
+        "local_score": 2.866217851638794,
+        "temporal_rank": 2,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "productcatalog",
+        "tau": "2024-01-01 01:25:00",
+        "tau_index": 17,
+        "local_score": 3.069801092147827,
+        "temporal_rank": 3,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "recommendation",
+        "tau": "2024-01-01 01:30:00",
+        "tau_index": 18,
+        "local_score": 10.237266540527344,
+        "temporal_rank": 4,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "payment",
+        "tau": "2024-01-01 01:30:00",
+        "tau_index": 18,
+        "local_score": 2.963702440261841,
+        "temporal_rank": 5,
+        "temporal_margin": 0.0
+      }
+    ],
+    "spatial_cards": [
+      {
+        "candidate": "cart",
+        "spatial_score": 27.649930953979492,
+        "local_score": 20.3774356842041,
+        "spatial_rank": 1,
+        "supporting_callers": [
+          {
+            "caller": "frontend",
+            "score": 9.641412734985352,
+            "weight": 0.4463,
+            "contribution": 3.227221727371216
+          },
+          {
+            "caller": "recommendation",
+            "score": 10.237266540527344,
+            "weight": 0.2981,
+            "contribution": 2.288796901702881
+          },
+          {
+            "caller": "checkout",
+            "score": 9.16262435913086,
+            "weight": 0.2556,
+            "contribution": 1.7564750909805298
+          }
+        ],
+        "spatial_margin": 0.34360429644584656
+      },
+      {
+        "candidate": "redis-cart",
+        "spatial_score": 18.149295806884766,
+        "local_score": 2.866217851638794,
+        "spatial_rank": 2,
+        "supporting_callers": [
+          {
+            "caller": "cart",
+            "score": 20.3774356842041,
+            "weight": 1.0,
+            "contribution": 15.283077239990234
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "recommendation",
+        "spatial_score": 17.468326568603516,
+        "local_score": 10.237266540527344,
+        "spatial_rank": 3,
+        "supporting_callers": [
+          {
+            "caller": "frontend",
+            "score": 9.641412734985352,
+            "weight": 1.0,
+            "contribution": 7.231059551239014
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "checkout",
+        "spatial_score": 16.39368438720703,
+        "local_score": 9.16262435913086,
+        "spatial_rank": 4,
+        "supporting_callers": [
+          {
+            "caller": "frontend",
+            "score": 9.641412734985352,
+            "weight": 1.0,
+            "contribution": 7.231059551239014
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "email",
+        "spatial_score": 12.392440795898438,
+        "local_score": 5.520472526550293,
+        "spatial_rank": 5,
+        "supporting_callers": [
+          {
+            "caller": "checkout",
+            "score": 9.16262435913086,
+            "weight": 1.0,
+            "contribution": 6.8719682693481445
+          }
+        ],
+        "spatial_margin": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "D3",
+    "incident_id": "D3_INC_0002",
+    "root_cause_instance": "cart",
+    "failure_type": "network delay",
+    "star_top5": [
+      "cart",
+      "recommendation",
+      "frontend",
+      "checkout",
+      "email"
+    ],
+    "explanation": "Temporal 与 Spatio 的 Top-1 一致，Judge 直接提升该候选。",
+    "confidence": 0.92,
+    "temporal_margin": 0.0313,
+    "spatial_margin": 0.1262,
+    "temporal_cards": [
+      {
+        "candidate": "cart",
+        "tau": "2024-01-01 06:40:00",
+        "tau_index": 80,
+        "local_score": 14.269267082214355,
+        "temporal_rank": 1,
+        "temporal_margin": 0.03131648898124695
+      },
+      {
+        "candidate": "recommendation",
+        "tau": "2024-01-01 06:40:00",
+        "tau_index": 80,
+        "local_score": 12.034950256347656,
+        "temporal_rank": 2,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "frontend",
+        "tau": "2024-01-01 06:40:00",
+        "tau_index": 80,
+        "local_score": 9.246237754821777,
+        "temporal_rank": 3,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "email",
+        "tau": "2024-01-01 06:40:00",
+        "tau_index": 80,
+        "local_score": 3.263592004776001,
+        "temporal_rank": 4,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "payment",
+        "tau": "2024-01-01 06:40:00",
+        "tau_index": 80,
+        "local_score": 3.0219082832336426,
+        "temporal_rank": 5,
+        "temporal_margin": 0.0
+      }
+    ],
+    "spatial_cards": [
+      {
+        "candidate": "cart",
+        "spatial_score": 21.709444046020508,
+        "local_score": 14.269267082214355,
+        "spatial_rank": 1,
+        "supporting_callers": [
+          {
+            "caller": "frontend",
+            "score": 9.246237754821777,
+            "weight": 0.4463,
+            "contribution": 3.09494686126709
+          },
+          {
+            "caller": "recommendation",
+            "score": 12.034950256347656,
+            "weight": 0.2981,
+            "contribution": 2.690713882446289
+          },
+          {
+            "caller": "checkout",
+            "score": 8.630753517150879,
+            "weight": 0.2556,
+            "contribution": 1.6545153856277466
+          }
+        ],
+        "spatial_margin": 0.12620390951633453
+      },
+      {
+        "candidate": "recommendation",
+        "spatial_score": 18.969627380371094,
+        "local_score": 12.034950256347656,
+        "spatial_rank": 2,
+        "supporting_callers": [
+          {
+            "caller": "frontend",
+            "score": 9.246237754821777,
+            "weight": 1.0,
+            "contribution": 6.934678077697754
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "checkout",
+        "spatial_score": 15.565431594848633,
+        "local_score": 8.630753517150879,
+        "spatial_rank": 3,
+        "supporting_callers": [
+          {
+            "caller": "frontend",
+            "score": 9.246237754821777,
+            "weight": 1.0,
+            "contribution": 6.934678077697754
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "redis-cart",
+        "spatial_score": 13.80852222442627,
+        "local_score": 3.106572389602661,
+        "spatial_rank": 4,
+        "supporting_callers": [
+          {
+            "caller": "cart",
+            "score": 14.269267082214355,
+            "weight": 1.0,
+            "contribution": 10.701950073242188
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "productcatalog",
+        "spatial_score": 10.775248527526855,
+        "local_score": 2.8014957904815674,
+        "spatial_rank": 5,
+        "supporting_callers": [
+          {
+            "caller": "recommendation",
+            "score": 12.034950256347656,
+            "weight": 0.4968,
+            "contribution": 4.484222412109375
+          },
+          {
+            "caller": "frontend",
+            "score": 9.246237754821777,
+            "weight": 0.5032,
+            "contribution": 3.489530324935913
+          }
+        ],
+        "spatial_margin": 0.0
+      }
+    ]
+  },
+  {
+    "dataset": "D3",
+    "incident_id": "D3_INC_0003",
+    "root_cause_instance": "currency",
+    "failure_type": "network loss",
+    "star_top5": [
+      "currency",
+      "payment",
+      "shipping",
+      "checkout",
+      "productcatalog"
+    ],
+    "explanation": "Temporal 与 Spatio 的 Top-1 一致，Judge 直接提升该候选。",
+    "confidence": 0.92,
+    "temporal_margin": 0.1008,
+    "spatial_margin": 0.2684,
+    "temporal_cards": [
+      {
+        "candidate": "currency",
+        "tau": "2024-01-01 11:00:00",
+        "tau_index": 132,
+        "local_score": 18.128828048706055,
+        "temporal_rank": 1,
+        "temporal_margin": 0.10080146044492722
+      },
+      {
+        "candidate": "payment",
+        "tau": "2024-01-01 11:00:00",
+        "tau_index": 132,
+        "local_score": 8.991766929626465,
+        "temporal_rank": 2,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "shipping",
+        "tau": "2024-01-01 11:00:00",
+        "tau_index": 132,
+        "local_score": 6.702099800109863,
+        "temporal_rank": 3,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "productcatalog",
+        "tau": "2024-01-01 11:05:00",
+        "tau_index": 133,
+        "local_score": 4.967804431915283,
+        "temporal_rank": 4,
+        "temporal_margin": 0.0
+      },
+      {
+        "candidate": "cart",
+        "tau": "2024-01-01 11:05:00",
+        "tau_index": 133,
+        "local_score": 2.8168606758117676,
+        "temporal_rank": 5,
+        "temporal_margin": 0.0
+      }
+    ],
+    "spatial_cards": [
+      {
+        "candidate": "currency",
+        "spatial_score": 24.808927536010742,
+        "local_score": 18.128828048706055,
+        "spatial_rank": 1,
+        "supporting_callers": [
+          {
+            "caller": "payment",
+            "score": 8.991766929626465,
+            "weight": 0.3227,
+            "contribution": 2.17623233795166
+          },
+          {
+            "caller": "frontend",
+            "score": 11.554693222045898,
+            "weight": 0.1791,
+            "contribution": 1.5520840883255005
+          },
+          {
+            "caller": "checkout",
+            "score": 9.485325813293457,
+            "weight": 0.2144,
+            "contribution": 1.5252403020858765
+          },
+          {
+            "caller": "shipping",
+            "score": 6.702099800109863,
+            "weight": 0.2838,
+            "contribution": 1.4265419244766235
+          }
+        ],
+        "spatial_margin": 0.2683543264865875
+      },
+      {
+        "candidate": "checkout",
+        "spatial_score": 18.151344299316406,
+        "local_score": 9.485325813293457,
+        "spatial_rank": 2,
+        "supporting_callers": [
+          {
+            "caller": "frontend",
+            "score": 11.554693222045898,
+            "weight": 1.0,
+            "contribution": 8.666019439697266
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "payment",
+        "spatial_score": 16.105762481689453,
+        "local_score": 8.991766929626465,
+        "spatial_rank": 3,
+        "supporting_callers": [
+          {
+            "caller": "checkout",
+            "score": 9.485325813293457,
+            "weight": 1.0,
+            "contribution": 7.113994598388672
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "shipping",
+        "spatial_score": 13.816094398498535,
+        "local_score": 6.702099800109863,
+        "spatial_rank": 4,
+        "supporting_callers": [
+          {
+            "caller": "checkout",
+            "score": 9.485325813293457,
+            "weight": 1.0,
+            "contribution": 7.113994598388672
+          }
+        ],
+        "spatial_margin": 0.0
+      },
+      {
+        "candidate": "frontend",
+        "spatial_score": 11.554693222045898,
+        "local_score": 11.554693222045898,
+        "spatial_rank": 5,
+        "supporting_callers": [],
+        "spatial_margin": 0.0
+      }
+    ]
+  }
+]

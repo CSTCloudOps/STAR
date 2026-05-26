@@ -1,0 +1,36 @@
+{
+  "dataset": "D1",
+  "synthetic": true,
+  "seed": 2026,
+  "scale_factor": 0.001,
+  "num_instances": 46,
+  "num_failures": 146,
+  "time_span_days": 5,
+  "num_types": 5,
+  "failure_types": [
+    "Container Hardware",
+    "Network",
+    "CPU",
+    "Memory",
+    "Disk"
+  ],
+  "scenario": "cloud-deployed e-commerce simulation with realistic business traffic patterns and replayed failure scenarios",
+  "architecture": "46 nodes, including 40 microservices and 6 VMs",
+  "record_counts_original": {
+    "trace": 44858388,
+    "metric": 20917746,
+    "logs": "available"
+  },
+  "generated_time_windows": 1752,
+  "generated_records": {
+    "metric": 644736,
+    "log": 104572,
+    "trace": 394200
+  },
+  "topology_direction": "caller -> callee",
+  "incident_mode_counts": {
+    "temporal": 57,
+    "spatial": 52,
+    "ambiguous": 37
+  }
+}
